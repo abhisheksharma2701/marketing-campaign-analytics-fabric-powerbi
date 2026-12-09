@@ -1,0 +1,9 @@
+campaign_id,campaign_name,industry,channel,objective
+C01,Term Insurance - Search,BFSI,Google Search,Lead Gen
+C02,Term Insurance - Prospecting,BFSI,Meta,Lead Gen
+C03,Retirement Plan - Remarketing,BFSI,Meta,Lead Gen
+C04,Group Insurance - B2B,BFSI,LinkedIn,Lead Gen
+C05,Data Science Course - Search,EdTech,Google Search,Lead Gen
+C06,Coding Bootcamp - Prospecting,EdTech,Meta,Lead Gen
+C07,Scholarship Test - Lookalike,EdTech,Meta,Lead Gen
+C08,Upskilling - Working Pros,EdTech,LinkedIn,Lead Gen
